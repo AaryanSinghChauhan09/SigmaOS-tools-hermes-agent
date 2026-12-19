@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-hermes-agent-maintenance
-description: Maintain SigmaOS-tools-hermes-agent (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-tools-hermes-agent (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-tools-hermes-agent Maintenance & Parity Skill
