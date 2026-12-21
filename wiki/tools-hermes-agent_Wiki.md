@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** hermes-agent-runtime, tool-call-dispatcher
+- **Provides:** `hermes-agent-runtime`, `tool-call-dispatcher`
 - **Maturity:** Production
 - **Language:** rust
 
