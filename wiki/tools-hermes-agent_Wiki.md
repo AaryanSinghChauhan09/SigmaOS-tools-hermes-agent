@@ -1,6 +1,6 @@
 # SigmaOS-tools-hermes-agent Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 
