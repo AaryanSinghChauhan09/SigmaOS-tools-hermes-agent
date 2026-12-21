@@ -6,6 +6,10 @@
 - **Tests:** `tests/` present
 - **Provides:** `hermes-agent-runtime`, `tool-call-dispatcher`
 
+## Status
+
+**consolidated**
+
 ## Next milestone
 
 Ecosystem integration
