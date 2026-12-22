@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem.
+- **Description:** Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-hermes-agent` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-tools-hermes-agent
-- **Description:** > Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine
 - **Implementation:** Rust — 2 source file(s), ~150 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** `tests/` present · **CI workflows:** 1

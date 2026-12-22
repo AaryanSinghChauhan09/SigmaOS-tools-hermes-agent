@@ -3,7 +3,7 @@ name = "SigmaOS-tools-hermes-agent"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "> Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem"
+description = "Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine"
 upstream = []
 
 [contract]

@@ -3,7 +3,7 @@ name = "sigmaos_tools_hermes_agent"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS tools-hermes-agent component SigmaOS-native component"
+description = "Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine"
 
 [lib]
 name = "sigmaos_tools_hermes_agent"

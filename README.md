@@ -1,6 +1,6 @@
 # SigmaOS-tools-hermes-agent
 
-- **Description:** > Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 1 source file(s), ~140 non-empty LOC
 - **Tests:** `tests/` present
