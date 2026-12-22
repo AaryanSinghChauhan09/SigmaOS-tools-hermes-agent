@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** hermes-agent-runtime, tool-call-dispatcher
+- **Provides:** `hermes-agent-runtime`, `tool-call-dispatcher`
 - **Depends on:** —
 
 ## What's next
