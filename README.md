@@ -1,7 +1,7 @@
 # SigmaOS-tools-hermes-agent
 
 - **Description:** Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~140 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `hermes-agent-runtime`, `tool-call-dispatcher`
@@ -29,7 +29,7 @@ cargo run --release --
 ## What's next
 
 - Declared next milestone: Ecosystem integration
-- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
