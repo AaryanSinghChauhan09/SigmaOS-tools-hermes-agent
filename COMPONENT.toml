@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
